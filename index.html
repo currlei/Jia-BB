@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080516">
+<title>Seven Blue Bills — Jayda's 7th Birthday</title>
+<meta name="description" content="A private note for the Seven Blue Bills group at Jayda Reisse's 7th Birthday Celebration — Sunday, August 9, 2026 at Paragos, Bayambang, Pangasinan.">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect x='10' y='30' width='80' height='40' rx='5' fill='%231F3066' stroke='%23D4AF37' stroke-width='3'/%3E%3Ctext x='50' y='56' font-family='serif' font-size='16' fill='%23D4AF37' text-anchor='middle'%3E7%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+<script src="script.js" defer></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700&family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,600;1,9..144,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <a href="#top" class="skip-link"></a>
+<!-- Background -->
+<div class="fantasy-background">
+  <canvas id="atmosphereCanvas" class="atmosphere-canvas"></canvas>
+  <div class="aurora-blob aurora-1"></div>
+  <div class="aurora-blob aurora-2"></div>
+  <div class="aurora-blob aurora-3"></div>
+  <div class="moon-wrap"><div class="animated-moon"></div></div>
+</div>
+
+<!-- Header -->
+<header class="site-header">
+  <span class="brand">Seven Blue Bills</span>
+  <a href="https://jayda-birthday-eosin.vercel.app/" class="main-link">Main Invitation →</a>
+</header>
+
+<!-- ===== ENVELOPE STAGE ===== -->
+<section class="stage-viewport" id="stageViewport">
+
+  <div class="envelope-levitator" id="envelopeContainer">
+
+    <div class="envelope-wrap">
+
+      <!-- Envelope back panel -->
+      <div class="env-back"></div>
+
+      <!-- Envelope body (pocket) -->
+      <div class="env-pocket"></div>
+
+      <!-- Inner letter peek -->
+      <div class="env-letter-stub"></div>
+
+      <!-- FACE: portrait, sits on the body -->
+      <div class="env-face">
+        <div class="env-portrait-ring">
+          <img
+            class="env-portrait-img"
+            src="images/celebrant.jpg"
+            alt="Jayda Reisse"
+            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+          <div class="env-portrait-fallback" style="display:none;">J</div>
+        </div>
+      </div>
+
+      <!-- Top flap -->
+      <div class="env-flap" id="envelopeFlap"></div>
+
+      <!-- WAX SEAL BUTTON -->
+      <button class="wax-seal-btn" id="billButton"
+              aria-label="Break the seal to open the invitation"
+              aria-expanded="false">
+        <div class="seal-pulse"></div>
+        <div class="seal-disc">
+          <span class="seal-numeral">7</span>
+        </div>
+      </button>
+
+    </div><!-- /envelope-wrap -->
+
+    <p class="ritual-hint" id="lockHint">Break the seal to open</p>
+  </div>
+
+  <div class="magic-shockwave" id="magicShockwave"></div>
+</section>
+
+<!-- ===== OPENED CONTENT ===== -->
+<main class="content-card" id="luxuryParchment">
+
+  <!-- Top gold rule -->
+  <div class="card-top-rule"></div>
+
+  <div class="card-body">
+
+    <!-- Hero -->
+    <section class="card-section hero-section fade-in-section">
+      <p class="eyebrow">A Private Note For</p>
+      <h1 class="heading-display">The Seven<br>Blue Bills</h1>
+
+      <div class="hero-portrait">
+        <div class="hero-portrait-glow"></div>
+        <div class="hero-portrait-frame">
+          <img src="images/celebrant.jpg" alt="Jayda Reisse"
+               onerror="this.closest('.hero-portrait').style.display='none';">
+        </div>
+      </div>
+
+      <p class="subtitle">Jayda Reisse's 7th Birthday Celebration</p>
+      <p class="body-text">
+        You have been chosen as one of the legendary seven who carry a blue bill — a token of prosperity and good fortune at Jayda's celebration. Thank you for being part of her magical story.
+      </p>
+    </section>
+
+    <!-- Venue & date -->
+    <section class="card-section fade-in-section">
+      <div class="section-ornament"><span>✦</span></div>
+      <p class="eyebrow">Gathering Details</p>
+      <h2 class="heading-section">Where &amp; When</h2>
+      <div class="info-cards">
+        <div class="info-card">
+          <p class="info-card-label">Venue</p>
+          <p class="info-card-value">Paragos, Bayambang<br>Pangasinan</p>
+          <a class="info-card-link"
+             href="https://www.google.com/maps/search/?api=1&query=Paragos+Bayambang+Pangasinan"
+             target="_blank" rel="noopener">Get Directions →</a>
+        </div>
+        <div class="info-card">
+          <p class="info-card-label">Date &amp; Time</p>
+          <p class="info-card-value">Sunday<br>August 9, 2026</p>
+          <p class="info-card-sub">Gates open at 2:00 PM</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gift / QR -->
+    <section class="card-section fade-in-section">
+      <div class="section-ornament"><span>✦</span></div>
+      <p class="eyebrow">Birthday Offering</p>
+      <h2 class="heading-section">Gift for Jayda</h2>
+      <p class="body-text compact">
+        Your presence is the greatest gift. For those who wish to send a monetary blessing, you may scan below to contribute to Jayda's Birthday Fund.
+      </p>
+      <div class="qr-box">
+        <div class="qr-shimmer"></div>
+        <img class="qr-img" src="images/gift-qr.jpg" alt="Scan to send a gift"
+             onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+        <svg class="qr-fallback" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" style="display:none;">
+          <rect width="100" height="100" fill="#F8F5EE" rx="6"/>
+          <g fill="#1E3A8A">
+            <rect x="8" y="8" width="20" height="20" rx="2"/>
+            <rect x="12" y="12" width="12" height="12" fill="#F8F5EE"/>
+            <rect x="15" y="15" width="6" height="6"/>
+            <rect x="72" y="8" width="20" height="20" rx="2"/>
+            <rect x="76" y="12" width="12" height="12" fill="#F8F5EE"/>
+            <rect x="79" y="15" width="6" height="6"/>
+            <rect x="8" y="72" width="20" height="20" rx="2"/>
+            <rect x="12" y="76" width="12" height="12" fill="#F8F5EE"/>
+            <rect x="15" y="79" width="6" height="6"/>
+            <rect x="36" y="12" width="8" height="8"/>
+            <rect x="52" y="16" width="6" height="6"/>
+            <rect x="36" y="44" width="12" height="12"/>
+            <rect x="56" y="40" width="8" height="8"/>
+            <rect x="76" y="44" width="10" height="6"/>
+          </g>
+        </svg>
+      </div>
+      <p class="qr-caption">Scan to contribute to Jayda's Birthday Fund</p>
+    </section>
+
+    <!-- RSVP -->
+    <section class="card-section rsvp-section fade-in-section">
+      <div class="section-ornament"><span>✦</span></div>
+      <p class="eyebrow">Confirm Your Attendance</p>
+      <h2 class="heading-section">RSVP</h2>
+
+      <form id="rsvpForm" class="rsvp-form" novalidate>
+        <div class="field-group">
+          <label for="guestName">Your Full Name</label>
+          <input type="text" id="guestName" name="guestName" required
+                 autocomplete="name"
+                 placeholder="e.g. Maria Santos">
+        </div>
+
+        <div class="field-group">
+          <label>Will you be joining us?</label>
+          <div class="pill-group" id="attendGroup" role="radiogroup" aria-label="Attendance">
+            <label class="pill-node" data-value="yes">
+              <input type="radio" name="attending" value="yes">
+              Joyfully Yes
+            </label>
+            <label class="pill-node" data-value="no">
+              <input type="radio" name="attending" value="no">
+              Can't Make It
+            </label>
+            <label class="pill-node" data-value="maybe">
+              <input type="radio" name="attending" value="maybe">
+              Still Deciding
+            </label>
+          </div>
+        </div>
+
+        <div class="field-group" id="guestCountRow">
+          <label for="guestCount">Number of guests in your party</label>
+          <div class="select-wrap">
+            <select id="guestCount" name="guestCount">
+              <option value="1">Just me (1 person)</option>
+              <option value="2">2 persons</option>
+              <option value="3">3 persons</option>
+              <option value="4">4 persons</option>
+              <option value="5+">5 or more</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="field-group">
+          <label for="guestNote">A birthday wish for Jayda <span class="label-optional">(optional)</span></label>
+          <textarea id="guestNote" name="guestNote" rows="3"
+                    placeholder="Write your message here…"></textarea>
+        </div>
+
+        <button type="submit" class="submit-btn">
+          <span>Send My RSVP</span>
+        </button>
+        <p class="error-banner" id="rsvpError" role="alert" style="display:none;"></p>
+      </form>
+
+      <div class="success-card" id="rsvpSuccess" role="status" style="display:none;">
+        <div class="success-star">✦</div>
+        <h3>Response Received!</h3>
+        <p>We've recorded your RSVP. Can't wait to celebrate with you on August 9!</p>
+        <a href="#top" class="back-link">Back to top</a>
+      </div>
+    </section>
+
+    <footer class="card-footer">
+      <p>Jayda Reisse's 7th Birthday · August 9, 2026</p>
+      <a href="https://jayda-birthday-eosin.vercel.app/" class="footer-link">Return to Main Invitation</a>
+    </footer>
+
+  </div><!-- /card-body -->
+</main>
+
+</body>
+</html>
